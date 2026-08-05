@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+Fisher Calculator
+</title>
+
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+
+<body>
+
+
+<nav class="navbar">
+
+    <div class="logo">
+        Fisher Math Engine
+    </div>
+
+
+    <div class="nav-links">
+
+        <a href="../index.html">
+            首頁
+        </a>
+
+        <a href="calculator.html">
+            計算機
+        </a>
+
+        <a href="#">
+            繪圖
+        </a>
+
+        <a href="#">
+            筆記
+        </a>
+
+        <a href="#">
+            研究
+        </a>
+
+    </div>
+
+</nav>
+
+
+
+<section class="calculator-header">
+
+<h1>
+🧮 Fisher Calculator
+</h1>
+
+<p>
+Mathematical Computing System
+</p>
+
+</section>
+
+
+
+
+<div class="calculator">
+
+
+<input id="display"
+type="text"
+readonly>
+
+
+
+<!-- Basic Mode -->
+
+<div class="buttons" id="basic">
+
+
+<button onclick="clearDisplay()">
+C
+</button>
+
+
+<button onclick="deleteLast()">
+←
+</button>
+
+
+<button onclick="input('(')">
+(
+</button>
+
+
+<button onclick="input(')')">
+)
+</button>
+
+
+
+<button onclick="input('7')">
+7
+</button>
+
+
+<button onclick="input('8')">
+8
+</button>
+
+
+<button onclick="input('9')">
+9
+</button>
+
+
+<button onclick="input('/')">
+÷
+</button>
+
+
+
+<button onclick="input('4')">
+4
+</button>
+
+
+<button onclick="input('5')">
+5
+</button>
+
+
+<button onclick="input('6')">
+6
+</button>
+
+
+<button onclick="input('*')">
+×
+</button>
+
+
+
+<button onclick="input('1')">
+1
+</button>
+
+
+<button onclick="input('2')">
+2
+</button>
+
+
+<button onclick="input('3')">
+3
+</button>
+
+
+<button onclick="input('-')">
+-
+</button>
+
+
+
+<button onclick="input('0')">
+0
+</button>
+
+
+<button onclick="input('.')">
+.
+</button>
+
+
+<button onclick="calculate()">
+=
+</button>
+
+
+<button onclick="input('+')">
++
+</button>
+
+
+</div>
+
+
+
+
+
+<!-- Scientific Mode -->
+
+<div class="scientific-buttons" id="scientific">
+
+
+<button onclick="input('Math.sin(')">
+sin
+</button>
+
+
+<button onclick="input('Math.cos(')">
+cos
+</button>
+
+
+<button onclick="input('Math.tan(')">
+tan
+</button>
+
+
+<button onclick="input('Math.sqrt(')">
+√
+</button>
+
+
+<button onclick="input('Math.PI')">
+π
+</button>
+
+
+<button onclick="input('Math.E')">
+e
+</button>
+
+
+</div>
+
+
+
+
+
+<!-- Future Modes -->
+
+
+<div id="algebra">
+
+</div>
+
+
+
+<div id="calculus">
+
+</div>
+
+
+
+
+
+<!-- Mode Select -->
+
+
+<div class="modes">
+
+
+<button onclick="showMode('basic')">
+Basic
+</button>
+
+
+<button onclick="showMode('scientific')">
+Scientific
+</button>
+
+
+<button onclick="showMode('algebra')">
+Algebra
+</button>
+
+
+<button onclick="showMode('calculus')">
+Calculus
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<script src="../js/calculator.js"></script>
+
+
+</body>
+
+</html>
