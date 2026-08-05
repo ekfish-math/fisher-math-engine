@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    height: 100vh;
+
+    background: #0f172a;
+
+    color: white;
+
+    font-family: Arial, "Microsoft JhengHei", sans-serif;
+
+}
+
+
+
+.hero {
+
+    height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+}
+
+
+
+.hero h1 {
+
+    font-size: 60px;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+.hero p {
+
+    font-size: 24px;
+
+    opacity: 0.8;
+
+    margin-bottom: 40px;
+
+}
+
+
+
+.hero button {
+
+    padding: 15px 40px;
+
+    font-size: 20px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+
+}
